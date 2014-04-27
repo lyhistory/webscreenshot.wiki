@@ -1,10 +1,17 @@
 ### Linux
 1. Get the latest phantomjs download link. The current version is 1.9.7.  
-    ```http://phantomjs.org/download.html
-    ```  
-2. Download it on your system  and untar it wherever you want, let's say /opt  
-    ``$ cd /opt  
-    $ wget https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.7-linux-x86_64.tar.bz2
+    ``http://phantomjs.org/download.html``  
+
+2. Download it on your system  and untar it wherever you want, let's say `/opt`  
+    ``$ cd /opt``  
+    ``$ wget https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.7-linux-x86_64.tar.bz2``  
     ``$ tar xvf https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.7-linux-x86_64.tar.bz2``  
+  
+3. Make a symlink to the phantomjs binary in your `/usr/local/bin` directory  
+    ``$ ln -s /opt/phantomjs-1.9.7-linux-i686/bin/phantomjs /usr/local/bin/phantomjs``  
+
+4. Execute the binary with the `-v` option to check that everything works  
+    ``$ phantomjs -v``  
+    ``1.9.7``  
 
 ### Windows
