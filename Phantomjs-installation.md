@@ -13,5 +13,3 @@
 4. Execute the binary with the `-v` option to check that everything works  
     ``$ phantomjs -v``  
     ``1.9.7``  
-
-### Windows
