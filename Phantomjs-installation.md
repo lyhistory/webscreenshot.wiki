@@ -1,5 +1,5 @@
 ### Linux
-1. Get the latest phantomjs download link. The current version is 1.9.7.  
+1. Get the latest phantomjs program. The current version is 1.9.7.  
     ``http://phantomjs.org/download.html``  
 
 2. Download it on your system  and untar it wherever you want, let's say `/opt`  
@@ -15,7 +15,7 @@
     ``1.9.7``  
 
 ### Windows
-1. Get the latest phantomjs download link. The current version is 1.9.7.  
+1. Get the latest phantomjs program. The current version is 1.9.7.  
     ``http://phantomjs.org/download.html``  
   
 2. Download it on your system  and untar it wherever you want, let's say `C:\Program Files\phantomjs-1.9.7-windows\phantomjs-1.9.7-windows`  
