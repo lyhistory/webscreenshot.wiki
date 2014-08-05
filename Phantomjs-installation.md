@@ -13,3 +13,15 @@
 4. Execute the binary with the `-v` option to check that everything works  
     ``$ phantomjs -v``  
     ``1.9.7``  
+
+### Windows
+1. Get the latest phantomjs download link. The current version is 1.9.7.  
+    ``http://phantomjs.org/download.html``  
+  
+2. Download it on your system  and untar it wherever you want, let's say `C:\Program Files\phantomjs-1.9.7-windows\phantomjs-1.9.7-windows`  
+  
+3. Add `C:\Program Files\phantomjs-1.9.7-windows\phantomjs-1.9.7-windows` to the PATH environment variable (user or system, whatever)  
+  
+4. Execute the binary with the `-v` option to check that everything works  
+    `` phantomjs -v``  
+    ``1.9.7``
