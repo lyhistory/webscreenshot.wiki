@@ -1,4 +1,7 @@
-### Linux
+### Linux (debian, Ubuntu)
+1. `apt-get update && apt-get install phantomjs`
+
+### Linux (other distributions, like Kali)
 1. Get the latest phantomjs program. The current version is 1.9.7.  
     ``http://phantomjs.org/download.html``  
 
