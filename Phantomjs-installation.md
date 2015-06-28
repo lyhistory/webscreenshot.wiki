@@ -9,7 +9,7 @@
 2. Download it on your system (choose 32 or 64bits) and untar it wherever you want, let's say `/opt`  
     ``$ cd /opt``  
     ``$ wget https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.7-linux-x86_64.tar.bz2``  
-    ``$ tar xvf https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.7-linux-x86_64.tar.bz2``  
+    ``$ tar xvf phantomjs-1.9.7-linux-x86_64.tar.bz2``  
   
 3. Make a symlink to the phantomjs binary in your `/usr/local/bin` directory  
     ``$ ln -s /opt/phantomjs-1.9.7-linux-i686/bin/phantomjs /usr/local/bin/phantomjs``  
