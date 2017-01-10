@@ -1,0 +1,2 @@
+* `Q`: "webscreenshot does not work with **HTTPS Websites**"  
+* `A`: You are probably using an **old version of PhantomJS**, update it to the latest version of the branch 2.X. [Up to the **version 2.0**](https://github.com/ariya/phantomjs/issues/12524), PhantomJS does **only support SSLv2, SSLv3 and TLSv1.0 protocols** (nor TLSv1. neither TLSv1.2), the Web server you are trying to screenshots might only offer TLSv1.1 and TLSv1.2.
