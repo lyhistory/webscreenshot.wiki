@@ -5,4 +5,4 @@
 
 
 * `Q`: "webscreenshot does not work with **certain or all HTTPS Websites** and I'm running an **headless** OS and executing `phantomjs` in a shell returns `"QXcbConnection: Could not connect to display"`
-* `A`: Install the `xvfb` dependency (`apt-get install xvfb` etc.) and try `xvfb-run webscreenshot -i list.txt` ([cf. that issue](https://github.com/maaaaz/webscreenshot/issues/10))
+* `A`: Install the `xvfb` dependency (`apt-get install xvfb` etc.) and use the webscreenshot `--no-xserver` option, which is wrapper around `xvfb-run` ([cf. that issue](https://github.com/maaaaz/webscreenshot/issues/10))
