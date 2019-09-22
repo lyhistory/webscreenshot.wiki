@@ -9,5 +9,5 @@
 
 
 ***
-* `Q`: "I want to call webscreenshot from inside another Python script"
+* `Q`: "I want to call webscreenshot **from inside another Python script**"
 * `A`: `webscreenshot` is not yet coded as a Python lib but you can [try this](https://github.com/maaaaz/webscreenshot/issues/19)
