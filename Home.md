@@ -1,3 +1,3 @@
-Welcome to the webscreenshot wiki!
+Welcome to the `webscreenshot` wiki!
 
-Look at the existing pages on right for further information.
+Take a look at the existing pages on right for further information.
