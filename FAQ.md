@@ -12,7 +12,7 @@
 ***
 ### Calling from another script
 * `Q`: "I want to call webscreenshot **from inside another Python script**"
-* `A`: `webscreenshot` is not yet coded as a Python lib but you can try this in Python 2 or 3 (originally from [that issue]( https://github.com/maaaaz/webscreenshot/issues/19) but the base code evolved)
+* `A`: `webscreenshot` is not yet coded as a Python lib but you can try this in Python 2 or 3 (originally from [that issue]( https://github.com/maaaaz/webscreenshot/issues/19) but the base code evolved). You can adapt each option.
 
 ```
 import argparse
@@ -22,7 +22,7 @@ from webscreenshot.webscreenshot import *
 url_list = ['http://google.fr', 'http://google.com']
 
 # defining options manually
-options = argparse.Namespace(URL=None, cookie=None, format='png', header=None, http_password=None, http_username=None, input_file=None, log_level='DEBUG', multiprotocol=False, no_xserver=False, output_directory='/tmp/screenshots', port=None, proxy=None, proxy_auth=None, proxy_type=None, quality=75, renderer='phantomjs', renderer_binary=None, ssl=False, timeout=30, verbosity=2, window_size='1200,800', workers=4)
+options = argparse.Namespace(URL=None, cookie=None, format='png', header=None, http_password=None, http_username=None, imagemagick_binary=None, input_file=None, label=False, log_level='DEBUG', multiprotocol=False, no_xserver=False, output_directory='/tmp/screenshots', port=None, proxy=None, proxy_auth=None, proxy_type=None, quality=75, renderer='phantomjs', renderer_binary=None, ssl=False, timeout=30, verbosity=2, window_size='1200,800', workers=4)
 
 # actually launching the function
 take_screenshot(url_list, options)
