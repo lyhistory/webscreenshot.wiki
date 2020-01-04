@@ -15,7 +15,7 @@
 
 4. Execute the binary with the `-v` option to check that everything works  
     ```
-    $ magick -version
+    $ convert -version
     Version: ImageMagick 7.0.9-13 Q16 x86_64 2020-01-01 https://imagemagick.org
     Copyright: © 1999-2020 ImageMagick Studio LLC
     License: https://imagemagick.org/script/license.php
