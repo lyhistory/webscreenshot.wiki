@@ -11,7 +11,7 @@
     ``$ chmod +x ./magick``  
   
 3. Make a symlink to the phantomjs binary in your `/usr/local/bin` directory  
-    ``$ ln -s /opt/imagemagick/magick /usr/local/bin/magick``  
+    ``$ ln -s /opt/imagemagick/magick /usr/local/bin/convert``  
 
 4. Execute the binary with the `-v` option to check that everything works  
     ```
