@@ -24,6 +24,6 @@
     ```  
 
 ### Windows
-Follow that [tutorial](http://blog.gregzaal.com/install-imagemagick/) (archived [here](https://web.archive.org/web/20200104180400/http://blog.gregzaal.com/install-imagemagick/)), just be sure to check `Add application directory to your system path`
+Follow that [tutorial](http://blog.gregzaal.com/install-imagemagick/) (archived [here](https://web.archive.org/web/20200104180400/http://blog.gregzaal.com/install-imagemagick/)), just be sure to check `Add application directory to your system path` and `Install legacy utilities`
 
 ![](http://blog.gregzaal.com/wp-content/uploads/2013/07/2017-03-12_10-49-05_ImageMagick-7.0.5-2-Q16-x64-dll.tmp_.png)
