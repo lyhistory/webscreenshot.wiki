@@ -1,5 +1,7 @@
-### Linux (Debian, Ubuntu, Kali)
-1. `apt-get update && apt-get install phantomjs`
+For [this reason](https://github.com/maaaaz/webscreenshot/wiki/FAQ#ssltls-errors-in-old-phantomjs), ensure to install a version > 2
+
+### Linux (Debian, Ubuntu, Kali and [distributions providing a native package](https://pkgs.org/search/?q=phantomjs))
+1. `apt-get update && apt-get install phantomjs` (replace `apt-get` by your distribution package manager)
 
 ### Linux (other distributions)
 1. Get the latest phantomjs program. The current version was 2.1.1 at the time of writing this tutorial.  
