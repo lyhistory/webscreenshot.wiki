@@ -1,5 +1,5 @@
-### Linux (Debian, Ubuntu, Kali)
-1. `apt-get update && apt-get install imagemagick`
+### Linux (Debian, Ubuntu, Kali and [distributions providing a native package](https://pkgs.org/search/?q=imagemagick) )
+1. `apt-get update && apt-get install imagemagick` (replace apt-get by your distribution package manager)
 
 ### Linux (other distributions)
 1. Get the latest ImageMagick program. The current version was 7.0.9 at the time of writing this tutorial.  
