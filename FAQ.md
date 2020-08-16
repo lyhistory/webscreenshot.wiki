@@ -12,7 +12,7 @@
 ***
 ### Calling from another script
 * `Q`: "I want to call webscreenshot **from inside another Python script**"
-* `A`: `webscreenshot` is not yet coded as a Python lib but you can try the following code in Python 2 or 3 (originally from [that issue]( https://github.com/maaaaz/webscreenshot/issues/19) but the base code evolved). You can, of course, adapt each option to your purpose.
+* `A`: `webscreenshot` is not yet coded as a Python lib but you can try the following code in Python 2 or 3 (originally from [that issue]( https://github.com/maaaaz/webscreenshot/issues/19) but the base code evolved). You can, of course, adapt each option to your purpose.  
 Note that this method currently does not work when using [Python 3.8+ on Windows](https://github.com/maaaaz/webscreenshot/issues/19#issuecomment-663836363)
 
 ```
