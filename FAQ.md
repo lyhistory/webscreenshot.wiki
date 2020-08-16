@@ -27,3 +27,4 @@ options = argparse.Namespace(URL=None, ajax_max_timeouts='1400,1800', cookie=Non
 # actually launching the function
 take_screenshot(url_list, options)
 ```
+Note that this method currently does not work when using [Python 3.8+ on Windows](https://github.com/maaaaz/webscreenshot/issues/19#issuecomment-663836363)
