@@ -6,7 +6,7 @@
 
 ### Headless OS
 * `Q`: "webscreenshot does not work with **certain or all HTTPS Websites** and I'm running an **headless** OS and executing `phantomjs` in a shell returns `"QXcbConnection: Could not connect to display"`
-* `A`: Install the `xvfb` dependency (`apt-get install xvfb` etc.) and use the webscreenshot `--no-xserver` option, which is wrapper around `xvfb-run` ([cf. that issue](https://github.com/maaaaz/webscreenshot/issues/10))
+* `A`: Install the `xvfb` dependency (`apt-get install xvfb` etc.) and use the webscreenshot `--no-xserver` option, which is wrapper around `xvfb-run` ([cf. that issue](https://github.com/maaaaz/webscreenshot/issues/10)). From version 2.92, webscreenshot will try to detect if running on an headless OS or not, and apply automatically `--no-xserver`
 
 
 ***
