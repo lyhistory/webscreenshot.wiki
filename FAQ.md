@@ -30,9 +30,14 @@ take_screenshot(url_list, options)
 ```
 ***
 ### File and folder paths with whitespaces on Windows
-Webscreenshot currently does support paths containing whitespaces (for instance in the current working directory, cf. https://github.com/maaaaz/webscreenshot/issues/48)
+Webscreenshot currently does not support paths containing whitespaces (for instance in the current working directory, or renderer binary path cf. https://github.com/maaaaz/webscreenshot/issues/48)
 
 ***
-### Screenshot before the page totally loaded
+### Screenshot taken before the page is totally loaded
 * `Q`: Screenshots are taken before the page is totally loaded
-* `A`: It is possible to bypass the [`--ajax-max-timeout` option](https://github.com/maaaaz/webscreenshot/issues/22), currently only supported by the `phantomjs` renderer
+* `A`: It is possible to address this issue by playing with the [`--ajax-max-timeout` option](https://github.com/maaaaz/webscreenshot/issues/22), currently only supported by the `phantomjs` renderer
+
+***
+### Non functional screenshot window size 
+* `Q`: The `--window-size` parameter does not seem to work, or does not work for my current renderer
+* `A`: Yes, it is known bug for `phantomjs`, take a look at [this issue](https://github.com/maaaaz/webscreenshot/issues/44) to find an alternative with `ImageMagick`  
