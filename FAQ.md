@@ -40,3 +40,7 @@ Webscreenshot currently does not support paths containing whitespaces (for insta
 ### Non functional screenshot window size 
 * `Q`: The `--window-size` parameter does not seem to work, or does not work for my current renderer
 * `A`: Yes, it is known bug for `phantomjs`, take a look at [this issue](https://github.com/maaaaz/webscreenshot/issues/44) to find an alternative with `ImageMagick`  
+
+***
+### Executing custom JavaScript code before the screenshot is taken
+This is currently supported, only for the `phantomjs` renderer, with the `--custom-js` option (cf. https://github.com/maaaaz/webscreenshot/issues/34)
