@@ -62,3 +62,22 @@ $ phantomjs --debug=true --ignore-ssl-errors=true --ssl-protocol=any --ssl-ciphe
 2020-11-11T17:47:19 [DEBUG] CookieJar - Saved "NID=204=gMk8Wbwgx-E0V
 ...
 ```
+
+Similarly, `chrome` and `chromium` renderers can be put in verbose mode with these options [`--enable-logging=stderr --v=1`](https://www.chromium.org/for-testers/enable-logging)
+```
+$ google-chrome --enable-logging=stderr --v=1 --allow-running-insecure-content --ignore-certificate-errors --ignore-urlfetcher-cert-requests --reduce-security-for-testing --no-sandbox --headless --disable-gpu --hide-scrollbars --incognito -screenshot="/tmp/screenshots/http_google.fr_80.png" --window-size=1200,800 "http://google.fr:80"
+
+[1111/175025.343329:INFO:cpu_info.cc(53)] Available number of cores: 4
+[1111/175025.343381:INFO:cpu_info.cc(53)] Available number of cores: 4
+[1111/175025.343544:VERBOSE1:zygote_main_linux.cc(218)] ZygoteMain: initializing 0 fork delegates
+[1111/175025.343553:VERBOSE1:zygote_main_linux.cc(218)] ZygoteMain: initializing 0 fork delegates
+[1111/175025.356417:VERBOSE1:webrtc_internals.cc(118)] Could not get the download directory.
+[1111/175025.370477:VERBOSE1:breakpad_linux.cc(2070)] Non Browser crash dumping enabled for: gpu-process
+[1111/175025.381743:VERBOSE1:breakpad_linux.cc(2070)] Non Browser crash dumping enabled for: renderer
+[1111/175025.411370:ERROR:paint_controller.cc(634)] PaintController::FinishCycle() completed
+[1111/175025.444807:VERBOSE1:configured_proxy_resolution_service.cc(845)] PAC support disabled because there is no system implementation
+[1111/175025.445869:VERBOSE1:configured_proxy_resolution_service.cc(845)] PAC support disabled because there is no system implementation
+[1111/175025.447923:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: http://google.fr/
+[1111/175025.526322:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: http://www.google.fr/
+...
+```
