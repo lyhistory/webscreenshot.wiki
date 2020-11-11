@@ -6,7 +6,7 @@ Here below are explained some steps and advices in order to identify the root ca
 
 ***
 
-#### 1. Put `webscreenshot` in DEBUG verbose mode with the `-vv` option
+#### 1. Put `webscreenshot` in DEBUG verbose mode with the `-vv` option to see more context, and to see raw commands
 ```
 $ webscreenshot -vv google.fr
 webscreenshot.py version 2.94
