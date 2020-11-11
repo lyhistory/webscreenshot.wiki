@@ -4,6 +4,8 @@ For [this reason](https://github.com/maaaaz/webscreenshot/wiki/FAQ#ssltls-errors
 1. `apt-get update && apt-get install phantomjs` (replace `apt-get` by your distribution package manager)
 
 ### Linux (other distributions)
+0. First, install [some dependencies](https://www.vultr.com/docs/how-to-install-phantomjs-on-ubuntu-16-04)
+
 1. Get the latest phantomjs program. The current version was 2.1.1 at the time of writing this tutorial.  
     ``http://phantomjs.org/download.html``  
     ``https://bitbucket.org/ariya/phantomjs/downloads``  
