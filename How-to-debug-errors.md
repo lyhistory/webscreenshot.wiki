@@ -28,4 +28,37 @@ webscreenshot.py version 2.94
 ***
 
 #### 2. Execute a raw command with a debug flag
-For instance
+For instance, the `phantomjs` renderer accepts a [`--debug=true`](https://phantomjs.org/api/command-line.html) option to have a verbose output.
+
+```
+$ phantomjs --debug=true --ignore-ssl-errors=true --ssl-protocol=any --ssl-ciphers=ALL "/root/venvs/venvwebscreenshot3kali/local/lib/python2.7/site-packages/webscreenshot/webscreenshot.js" url_capture=http://google.fr:80 output_file="/tmp/screenshots/http_google.fr_80.png" width=1200 height=800 format=png quality=75 ajaxtimeout=1400 maxtimeout=1800
+
+2020-11-11T17:47:19 [DEBUG] CookieJar - Created but will not store cookies (use option '--cookies-file=<filename>' to enable persistent cookie storage)
+2020-11-11T17:47:19 [DEBUG] Set  "http"  proxy to:  "" : 1080
+2020-11-11T17:47:19 [DEBUG] Phantom - execute: Configuration
+2020-11-11T17:47:19 [DEBUG]      0 objectName : ""
+2020-11-11T17:47:19 [DEBUG]      1 cookiesFile : ""
+2020-11-11T17:47:19 [DEBUG]      2 diskCacheEnabled : "false"
+2020-11-11T17:47:19 [DEBUG]      3 maxDiskCacheSize : "-1"
+2020-11-11T17:47:19 [DEBUG]      4 diskCachePath : ""
+...
+2020-11-11T17:47:19 [DEBUG] Phantom - execute: Script & Arguments
+2020-11-11T17:47:19 [DEBUG]      script: "/root/venvs/venvwebscreenshot3kali/local/lib/python2.7/site-packages/webscreenshot/webscreenshot.js"
+2020-11-11T17:47:19 [DEBUG]      0 arg: "url_capture=http://google.fr:80"
+2020-11-11T17:47:19 [DEBUG]      1 arg: "output_file=/tmp/screenshots/http_google.fr_80.png"
+2020-11-11T17:47:19 [DEBUG]      2 arg: "width=1200"
+2020-11-11T17:47:19 [DEBUG]      3 arg: "height=800"
+2020-11-11T17:47:19 [DEBUG]      4 arg: "format=png"
+2020-11-11T17:47:19 [DEBUG]      5 arg: "quality=75"
+2020-11-11T17:47:19 [DEBUG]      6 arg: "ajaxtimeout=1400"
+2020-11-11T17:47:19 [DEBUG]      7 arg: "maxtimeout=1800"
+2020-11-11T17:47:19 [DEBUG] Phantom - execute: Starting normal mode
+2020-11-11T17:47:19 [DEBUG] WebPage - setupFrame ""
+2020-11-11T17:47:19 [DEBUG] FileSystem - _open: ":/modules/fs.js" QMap(("mode", QVariant(QString, "r")))
+2020-11-11T17:47:19 [DEBUG] FileSystem - _open: ":/modules/system.js" QMap(("mode", QVariant(QString, "r")))
+2020-11-11T17:47:19 [DEBUG] FileSystem - _open: ":/modules/webpage.js" QMap(("mode", QVariant(QString, "r")))
+2020-11-11T17:47:19 [DEBUG] WebpageCallbacks - getJsConfirmCallback
+2020-11-11T17:47:19 [DEBUG] WebpageCallbacks - getJsConfirmCallback
+2020-11-11T17:47:19 [DEBUG] CookieJar - Saved "NID=204=gMk8Wbwgx-E0V
+...
+```
