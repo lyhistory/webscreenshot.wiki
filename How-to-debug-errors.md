@@ -1,0 +1,28 @@
+Bugs encountered by running `webscreenshot` can come from two sources:
+* A) Bugs in the `webscreenshot` script itself, which as a reminder, is only a **wrapper** around different **renderers** (`phantomjs`, `chrome`, `chromium`, `edge chromium`, `firefox` etc.), meaning that `webscreenshot` executes **raw commands** around `renderers`
+* B) Bugs in the **renderer** itself
+
+Here below are explained some steps and advices in order to identify the root cause of a bug.
+
+***
+
+#### 1. Put `webscreenshot` in DEBUG verbose mode with the `-vv` option
+```
+webscreenshot -vv google.fr
+webscreenshot.py version 2.94
+
+[DEBUG][General] Options: Namespace(URL='google.fr', ajax_max_timeouts='1400,1800', cookie=None, crop=None, custom_js=None, format='png', header=None, http_password=None, http_username=None, imagemagick_binary=None, input_file=None, label=False, label_bg_color='NavajoWhite', label_size=60, log_level='DEBUG', multiprotocol=False, no_error_file=False, no_xserver=False, output_directory=u'/tmp/screenshots', port=None, proxy=None, proxy_auth=None, proxy_type=None, quality=75, renderer='phantomjs', renderer_binary=None, single_output_file=None, ssl=False, timeout=30, verbosity=2, window_size='1200,800', workers=4)
+
+[INFO][General] 'google.fr' has been formatted as 'http://google.fr:80' with supplied overriding options
+[+] 1 URLs to be screenshot
+[DEBUG][http://google.fr:80] Shell command to be executed
+'phantomjs --ignore-ssl-errors=true --ssl-protocol=any --ssl-ciphers=ALL "/root/venvs/venvwebscreenshot3kali/local/lib/python2.7/site-packages/webscreenshot/webscreenshot.js" url_capture=http://google.fr:80 output_file="/tmp/screenshots/http_google.fr_80.png" width=1200 height=800 format=png quality=75 ajaxtimeout=1400 maxtimeout=1800'
+
+[DEBUG][http://google.fr:80] Shell command PID 5986 ended normally
+[INFO][http://google.fr:80] Screenshot OK
+
+[+] 1 actual URLs screenshot
+[+] 0 error(s)
+```
+
+#### 2. Exe `webscreenshot` in DEBUG verbose mode with the `-vv` option
