@@ -32,3 +32,8 @@ For [this reason](https://github.com/maaaaz/webscreenshot/wiki/FAQ#ssltls-errors
 4. Open a command prompt and execute the binary with the `-v` option to check that everything works  
     ``phantomjs -v``  
     ``2.1.1``
+
+### macOS
+`webscreenshot` is not tested on macOS but [this post](https://github.com/maaaaz/webscreenshot/issues/21#issuecomment-719466021) explains that `phantomjs` can be installed that way:
+1. ``$ brew tap homebrew/cask``
+2. ``$ brew cask install phantomjs``
