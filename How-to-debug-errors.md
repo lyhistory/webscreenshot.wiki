@@ -8,7 +8,7 @@ Here below are explained some steps and advices in order to identify the root ca
 
 #### 1. Put `webscreenshot` in DEBUG verbose mode with the `-vv` option
 ```
-webscreenshot -vv google.fr
+$ webscreenshot -vv google.fr
 webscreenshot.py version 2.94
 
 [DEBUG][General] Options: Namespace(URL='google.fr', ajax_max_timeouts='1400,1800', cookie=None, crop=None, custom_js=None, format='png', header=None, http_password=None, http_username=None, imagemagick_binary=None, input_file=None, label=False, label_bg_color='NavajoWhite', label_size=60, log_level='DEBUG', multiprotocol=False, no_error_file=False, no_xserver=False, output_directory=u'/tmp/screenshots', port=None, proxy=None, proxy_auth=None, proxy_type=None, quality=75, renderer='phantomjs', renderer_binary=None, single_output_file=None, ssl=False, timeout=30, verbosity=2, window_size='1200,800', workers=4)
@@ -25,4 +25,7 @@ webscreenshot.py version 2.94
 [+] 0 error(s)
 ```
 
-#### 2. Exe `webscreenshot` in DEBUG verbose mode with the `-vv` option
+***
+
+#### 2. Execute a raw command with a debug flag
+For instance
