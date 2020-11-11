@@ -84,4 +84,4 @@ $ google-chrome --enable-logging=stderr --v=1 --allow-running-insecure-content -
 
 ***
 #### 3. Choose another renderer
-If one renderer shows some bug, try another one !
+If one renderer shows some bug, try another one by using `webscreenshot` `--renderer-binary` and `-r` options.
