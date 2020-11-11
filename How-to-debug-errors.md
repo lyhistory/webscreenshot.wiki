@@ -2,7 +2,7 @@ Bugs encountered by running `webscreenshot` can come from two sources:
 * A) Bugs in the `webscreenshot` script itself, which as a reminder, is only a **wrapper** around different **renderers** (`phantomjs`, `chrome`, `chromium`, `edge chromium`, `firefox` etc.), meaning that `webscreenshot` executes **raw commands** around `renderers`
 * B) Bugs in the **renderer** itself
 
-Here below are explained some steps and advices in order to identify the root cause of a bug.
+Here below are explained some steps and advices in order to identify the root cause of a bug, and get your screenshot.
 
 ***
 
@@ -81,3 +81,7 @@ $ google-chrome --enable-logging=stderr --v=1 --allow-running-insecure-content -
 [1111/175025.526322:VERBOSE1:network_delegate.cc(32)] NetworkDelegate::NotifyBeforeURLRequest: http://www.google.fr/
 ...
 ```
+
+***
+#### 3. Choose another renderer
+If one renderer shows some bug, try another one !
